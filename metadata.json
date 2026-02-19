@@ -1,0 +1,5 @@
+{
+  "name": "Nexus News - AI Powered Newsletter Platform",
+  "description": "A sophisticated multi-role newsletter platform (Sports, Economics, Politics) featuring reader subscriptions, writer drafting with AI assistance, and admin oversight. Powered by Gemini for smart content generation.",
+  "requestFramePermissions": []
+}
